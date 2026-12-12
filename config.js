@@ -63,6 +63,7 @@ const CONFIG = {
     { enabled: true,  name: "GitHub",     description: "Projekte ansehen",  url: "https://github.com/maxihihi",                            icon: "github" },
     { enabled: true,  name: "SoundCloud", description: "Musik anhören",     url: "https://soundcloud.com/maxihihi",                        icon: "soundcloud" },
     { enabled: false, name: "Instagram",  description: "Fotos ansehen",     url: "https://instagram.com/DEIN_NAME",                        icon: "instagram" },
-    { enabled: false, name: "TikTok",     description: "Clips ansehen",     url: "https://tiktok.com/@DEIN_NAME",                          icon: "tiktok" }
+    { enabled: false, name: "TikTok",     description: "Clips ansehen",     url: "https://tiktok.com/@DEIN_NAME",                          icon: "tiktok" },
+    { enabled: true, name: "X",     description: "Posts",     url: "https://x.com/Maxihihi_",                          icon: "X" }
   ]
 };
